@@ -103,11 +103,11 @@ adrTroop searchTroopTree(adrTroop root, int id) {
 }
 
 void initDefaultTroops(adrTroop &root) {
+    insertTroopTree(root, allocateTroopNode(3, "Giant", 12.0, 5));
     insertTroopTree(root, allocateTroopNode(1, "Barbarian", 9.0, 1));
     insertTroopTree(root, allocateTroopNode(2, "Archer", 8.0, 1));
-    insertTroopTree(root, allocateTroopNode(3, "Giant", 12.0, 5));
-    insertTroopTree(root, allocateTroopNode(4, "Dragon", 140.0, 20));
     insertTroopTree(root, allocateTroopNode(5, "P.E.K.K.A", 260.0, 25));
+    insertTroopTree(root, allocateTroopNode(4, "Dragon", 140.0, 20));
     insertTroopTree(root, allocateTroopNode(6, "Electro Dragon", 910.0, 30));
 }
 
